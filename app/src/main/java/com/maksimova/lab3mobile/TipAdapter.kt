@@ -30,7 +30,8 @@ class TipAdapter(
 
     override fun onBindViewHolder(holder: TipViewHolder, position: Int) {
         val tip = tips[position]
-        holder.dayNumber.text = "День ${tip.dayNumber}"
+        val dayPrefix = holder.itemView.context.getString(R.string.day_prefix)
+        holder.dayNumber.text = "$dayPrefix ${tip.dayNumber}"
         holder.title.text = tip.title
         holder.shortDescription.text = tip.shortDescription
         holder.image.setImageResource(tip.imageResId)

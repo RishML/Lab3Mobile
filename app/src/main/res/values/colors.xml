@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#4A6FA5</color>     <!-- пыльно-синий (верхняя панель) -->
+    <color name="primary_dark">#3D5A80</color>
+    <color name="accent">#5C7A9E</color>
+    <color name="background">#E8ECEF</color>   <!-- светло-серо-синий фон -->
+    <color name="card_background">#F0F4F8</color>  <!-- карточки серо-синие -->
+    <color name="day_number">#4A6FA5</color>   <!-- номер дня (пыльно-синий) -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#5D7184</color>
+    <color name="white">#FFFFFF</color>
 </resources>

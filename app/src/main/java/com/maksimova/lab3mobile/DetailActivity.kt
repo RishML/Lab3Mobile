@@ -20,13 +20,15 @@ class DetailActivity : AppCompatActivity() {
         val image: ImageView = findViewById(R.id.ivDetailImage)
         val fullDescription: TextView = findViewById(R.id.tvFullDescription)
 
-        dayNumber.text = "День ${tip.dayNumber}"
+        val dayPrefix = getString(R.string.day_prefix)
+        dayNumber.text = "$dayPrefix ${tip.dayNumber}"
         title.text = tip.title
         image.setImageResource(tip.imageResId)
         fullDescription.text = tip.fullDescription
 
+        // Показываем стрелку "Назад"
         supportActionBar?.setDisplayHomeAsUpEnabled(true)
-        supportActionBar?.title = tip.title
+        supportActionBar?.setTitle(tip.title)
     }
 
     override fun onSupportNavigateUp(): Boolean {
